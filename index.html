@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Study Desk</title>
+<meta name="claude:search" content="A student study dashboard with a task list, weekly study plan, focus timer, streak, progress chart and notes, plus a 3D crystal that grows brighter as you study. Data is saved in the browser. Also a pomodoro and to-do app.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app">
+<aside><h1>Study Desk</h1><nav id="nav"></nav><div class="row"><button id="theme">Change theme</button><button id="backup">Back up data</button><label>Restore backup <input type="file" id="restore" accept=".json"></label></div></aside>
+<main id="view"></main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
